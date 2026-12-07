@@ -17,7 +17,7 @@ jobs:
       run: |
         echo "release_name=${GITHUB_REF_NAME/v/Version }" >> $GITHUB_ENV
     - name: Publish a Draft Release
-      uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
+      uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
       with:
         draft: true  # Creates a Draft Release
         name: ${{ env.release_name }}
